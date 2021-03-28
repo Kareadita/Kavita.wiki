@@ -1,9 +1,9 @@
-Context actions are actions triggered from the overflow icon (TODO: Add Icon) and can be triggered on Library, Series, or Volume/Chapter. Some context actions are only available to Admins.
+Context actions are actions triggered from the overflow icon (TODO: Add Icon) and can be triggered on Library, Series, or Volume/Chapter. Some context actions are only available to Admins. **NOTE: All Scan based updates will not re-read the archive if it has not been modified since last scan.**
 
 # Actions
 
 ## Library
-- Scan Library: Triggers a scan of the underlying library. This is a heavy I/O task that will read and parse each archive file in the folders making up the library and update the database. This will only update cover images if a cover image is not already set in the database.
+- Scan Library: Triggers a scan of the underlying library. This is a heavy I/O task that will read and parse each archive file in the folders making up the library and update the database. This will only update cover images if a cover image is not already set in the database. 
 - Refresh Metadata: This is similar to Scan Library but it updates all cover images. It is a very slow call due to this, so avoid unless absolutely needed.
 
 ## Series
