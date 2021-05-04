@@ -1,4 +1,4 @@
-Context actions are actions triggered from the overflow icon (TODO: Add Icon) and can be triggered on Library, Series, or Volume/Chapter. Some context actions are only available to Admins. **NOTE: All Scan based updates will not re-read the archive if it has not been modified since last scan.**
+Context actions are actions triggered from the overflow icon ![icon](https://imgur.com/a/DuWPs3l) and can be triggered on Library, Series, or Volume/Chapter entities. Some context actions are only available to Admins. **NOTE: All Scan based updates will not re-read the archive if it has not been modified since last scan.**
 
 # Actions
 
@@ -8,6 +8,7 @@ Context actions are actions triggered from the overflow icon (TODO: Add Icon) an
 
 ## Series
 - Scan Library: This triggers the scan library for the library the series belongs to.
+- Refresh Metadata: This triggers a refresh of cover image and summary (parsed from comicinfo.xml in first volume) for just this Series.
 - Delete: Deletes the series from the Database. A future scan library will pick it back up. Warning: This will delete all progress and ratings associated with the item. 
 - Mark as Read: Marks the whole series (all volume/chapters) as read for the current user.
 - Mark as Unread: Marks the whole series (all volume/chapters) as unread for the current user.
