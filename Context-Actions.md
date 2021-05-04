@@ -1,4 +1,4 @@
-Context actions are actions triggered from the overflow icon ![icon](https://imgur.com/a/DuWPs3l) and can be triggered on Library, Series, or Volume/Chapter entities. Some context actions are only available to Admins. **NOTE: All Scan based updates will not re-read the archive if it has not been modified since last scan.**
+Context actions are actions triggered from the overflow icon ![icon](https://imgur.com/wvWHoOy) and can be triggered on Library, Series, or Volume/Chapter entities. Some context actions are only available to Admins. **NOTE: All Scan based updates will not re-read the archive if it has not been modified since last scan.**
 
 # Actions
 
