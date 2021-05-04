@@ -2,10 +2,12 @@ Kavita uses parsing to determine what is a series and what belongs to each serie
 
 A good structure would be:
 
-> /libraryroot/Series Name/Series Name v01.cbz
-> /libraryroot/Series Name/Series Name v02.cbz
-> /libraryroot/Series Name/Series Name v03 c01.cbz
-> /libraryroot/Series Name/Specials/Series Name Omake.cbz
+  
+    /libraryroot/Series Name/Series Name v01.cbz  
+    /libraryroot/Series Name/Series Name v02.cbz  
+    /libraryroot/Series Name/Series Name v03 c01.cbz  
+    /libraryroot/Series Name/Specials/Series Name Omake.cbz  
+
 
 ## Specials
 Kavita treats multiple types of files as "Specials" and will group them in a tab in series detail. An entity is considered a special when:
